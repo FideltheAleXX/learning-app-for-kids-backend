@@ -64,6 +64,7 @@ export class AuthorService {
           name: data.name,
           tag: data.tag,
           bio: data.bio,
+          avatarUrl: data.avatarUrl,
           birthday: new Date(data.birthday),
         },
       });
@@ -109,7 +110,7 @@ export class AuthorService {
       name: author.name,
       tag: author.tag,
       bio: author.bio ?? '',
-      avatarUrl: '',
+      avatarUrl: author.avatarUrl,
       birthday: author.birthday,
     };
   }

@@ -3,10 +3,6 @@ import { IsString, IsDateString, IsNotEmpty } from 'class-validator';
 export class CreateAuthorDto {
   @IsString()
   @IsNotEmpty()
-  id!: string;
-
-  @IsString()
-  @IsNotEmpty()
   name!: string;
 
   @IsString()
