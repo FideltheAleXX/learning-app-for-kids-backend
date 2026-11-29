@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Seuss",
+    "book": [{ "title": "The Cat in the Hat", "published": "01-01-1970" }],
+    "tag": "@dr_seuss",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "The sun did not shine. It was too wet to play. So we sat in the house All that cold, cold, wet day."
+  },
+  {
+    "id": 2,
+    "name": "Eric Carle",
+    "book": [
+      { "title": "The Very Hungry Caterpillar", "published": "01-01-1970" }
+    ],
+    "tag": "@eric_carle",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "In the light of the moon a little egg lay on a leaf."
+  },
+  {
+    "id": 3,
+    "name": "Maurice Sendak",
+    "book": [
+      { "title": "Where the Wild Things Are", "published": "01-01-1970" }
+    ],
+    "tag": "@maurice_sendak",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "And Max, the king of all wild things, was lonely."
+  },
+  {
+    "id": 4,
+    "name": "Mo Willems",
+    "book": [{ "title": "Elephant & Piggie", "published": "01-01-1970" }],
+    "tag": "@mo_willems",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "Today I will fly, - said Piggie. - No. You will not fly today, - said Elephant."
+  },
+  {
+    "id": 5,
+    "name": "Arnold Lobel",
+    "book": [{ "title": "Frog and Toad", "published": "01-01-1970" }],
+    "tag": "@arnold_lobel",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "A good plan is sometimes just a brave first step."
+  },
+  {
+    "id": 6,
+    "name": "Julia Donaldson",
+    "book": [{ "title": "The Gruffalo", "published": "01-01-1970" }],
+    "tag": "@jukia_donaldson",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "Some thoughts arrive softly and stay for years."
+  },
+  {
+    "id": 7,
+    "name": "Judith Kerr",
+    "book": [
+      { "title": "The Tiger Who Came to Tea", "published": "01-01-1970" }
+    ],
+    "tag": "@judith_kerr",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "A strange morning is still a morning worth exploring."
+  },
+  {
+    "id": 8,
+    "name": "Michael Rosen",
+    "book": [
+      { "title": "We're Going on a Bear Hunt", "published": "01-01-1970" }
+    ],
+    "tag": "@michael_rosen",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "Every little detail has somewhere it needs to be."
+  },
+  {
+    "id": 9,
+    "name": "Allan & Janet Ahlberg",
+    "book": [{ "title": "Peepo!, Funnybones", "published": "01-01-1970" }],
+    "tag": "@allan&janet_ahlberg",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "Kindness can travel farther than any hurried word."
+  },
+  {
+    "id": 10,
+    "name": "Jill Murphy",
+    "book": [{ "title": "The Worst Witch", "published": "01-01-1970" }],
+    "tag": "@julia_murphy",
+    "time": "5h",
+    "level": "1",
+    "birthday": "01-01-1950",
+    "quote": "A little imagination makes an ordinary day brighter."
+  }
+]
