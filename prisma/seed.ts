@@ -11,7 +11,8 @@ interface SeedAuthorEntry {
   tag: string;
   time?: string;
   level?: string;
-  quote: string;
+  quote?: string;
+  birthday: string;
 }
 
 const adapter = new PrismaPg({
@@ -37,7 +38,7 @@ async function main() {
         name: entry.name,
         tag: entry.tag,
         avatarUrl: `https://api.dicebear.com/9.x/thumbs/svg?seed=${encodeURIComponent(entry.tag)}`,
-        birthday: new Date('1950-01-01T00:00:00.000Z'),
+        birthday: new Date(entry.birthday),
       },
     });
 
@@ -61,26 +62,28 @@ async function main() {
       });
     }
 
-    const existingQuote = await prisma.quote.findFirst({
-      where: {
-        quote: entry.quote,
-        authorId: author.id,
-        bookId: book.id,
-      },
-    });
-
-    if (!existingQuote) {
-      await prisma.quote.create({
-        data: {
+    if (entry.quote?.trim()) {
+      const existingQuote = await prisma.quote.findFirst({
+        where: {
           quote: entry.quote,
           authorId: author.id,
           bookId: book.id,
         },
       });
+
+      if (!existingQuote) {
+        await prisma.quote.create({
+          data: {
+            quote: entry.quote,
+            authorId: author.id,
+            bookId: book.id,
+          },
+        });
+      }
     }
   }
 
-  console.log(`Seeded ${entries.length} authors, books, and quotes.`);
+  console.log(`Seeded ${entries.length} authors and books.`);
 }
 
 main()

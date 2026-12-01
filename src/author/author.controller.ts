@@ -27,6 +27,11 @@ export class AuthorController {
     return this.authorService.getOne(id);
   }
 
+  @Get('tag/:tag')
+  async getAuthorByTag(@Param('tag') tag: string): Promise<AuthorDto> {
+    return this.authorService.getAuthorByTag(tag);
+  }
+
   @Post()
   async createAuthor(@Body() data: CreateAuthorDto): Promise<AuthorDto> {
     return this.authorService.createAuthor(data);

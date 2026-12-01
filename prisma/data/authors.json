@@ -1,110 +1,92 @@
 [
   {
     "id": 1,
-    "name": "Dr. Seuss",
-    "book": [{ "title": "The Cat in the Hat", "published": "01-01-1970" }],
-    "tag": "@dr_seuss",
+    "name": "Lewis Carroll",
+    "book": [{ "title": "Alice's Adventures in Wonderland", "published": "1865-01-01", "gutenbergId": 11 }],
+    "tag": "@lewis_carroll",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "The sun did not shine. It was too wet to play. So we sat in the house All that cold, cold, wet day."
+    "birthday": "1832-01-27T00:00:00.000Z"
   },
   {
     "id": 2,
-    "name": "Eric Carle",
-    "book": [
-      { "title": "The Very Hungry Caterpillar", "published": "01-01-1970" }
-    ],
-    "tag": "@eric_carle",
+    "name": "L. Frank Baum",
+    "book": [{ "title": "The Wonderful Wizard of Oz", "published": "1900-01-01", "gutenbergId": 55 }],
+    "tag": "@l_frank_baum",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "In the light of the moon a little egg lay on a leaf."
+    "birthday": "1856-05-15T00:00:00.000Z"
   },
   {
     "id": 3,
-    "name": "Maurice Sendak",
-    "book": [
-      { "title": "Where the Wild Things Are", "published": "01-01-1970" }
-    ],
-    "tag": "@maurice_sendak",
+    "name": "Frances Hodgson Burnett",
+    "book": [{ "title": "The Secret Garden", "published": "1911-01-01", "gutenbergId": 113 }],
+    "tag": "@frances_hodgson_burnett",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "And Max, the king of all wild things, was lonely."
+    "birthday": "1849-11-24T00:00:00.000Z"
   },
   {
     "id": 4,
-    "name": "Mo Willems",
-    "book": [{ "title": "Elephant & Piggie", "published": "01-01-1970" }],
-    "tag": "@mo_willems",
+    "name": "Edith Nesbit",
+    "book": [{ "title": "The Railway Children", "published": "1906-01-01", "gutenbergId": 1874 }],
+    "tag": "@edith_nesbit",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "Today I will fly, - said Piggie. - No. You will not fly today, - said Elephant."
+    "birthday": "1858-08-15T00:00:00.000Z"
   },
   {
     "id": 5,
-    "name": "Arnold Lobel",
-    "book": [{ "title": "Frog and Toad", "published": "01-01-1970" }],
-    "tag": "@arnold_lobel",
+    "name": "Rudyard Kipling",
+    "book": [{ "title": "The Jungle Book", "published": "1894-01-01", "gutenbergId": 236 }],
+    "tag": "@rudyard_kipling",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "A good plan is sometimes just a brave first step."
+    "birthday": "1865-12-30T00:00:00.000Z"
   },
   {
     "id": 6,
-    "name": "Julia Donaldson",
-    "book": [{ "title": "The Gruffalo", "published": "01-01-1970" }],
-    "tag": "@jukia_donaldson",
+    "name": "Kenneth Grahame",
+    "book": [{ "title": "The Wind in the Willows", "published": "1908-01-01", "gutenbergId": 289 }],
+    "tag": "@kenneth_grahame",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "Some thoughts arrive softly and stay for years."
+    "birthday": "1859-03-08T00:00:00.000Z"
   },
   {
     "id": 7,
-    "name": "Judith Kerr",
-    "book": [
-      { "title": "The Tiger Who Came to Tea", "published": "01-01-1970" }
-    ],
-    "tag": "@judith_kerr",
+    "name": "Robert Louis Stevenson",
+    "book": [{ "title": "Treasure Island", "published": "1883-01-01", "gutenbergId": 120 }],
+    "tag": "@robert_louis_stevenson",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "A strange morning is still a morning worth exploring."
+    "birthday": "1850-11-13T00:00:00.000Z"
   },
   {
     "id": 8,
-    "name": "Michael Rosen",
-    "book": [
-      { "title": "We're Going on a Bear Hunt", "published": "01-01-1970" }
-    ],
-    "tag": "@michael_rosen",
+    "name": "Mark Twain",
+    "book": [{ "title": "The Adventures of Tom Sawyer", "published": "1876-01-01", "gutenbergId": 74 }],
+    "tag": "@mark_twain",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "Every little detail has somewhere it needs to be."
+    "birthday": "1835-11-30T00:00:00.000Z"
   },
   {
     "id": 9,
-    "name": "Allan & Janet Ahlberg",
-    "book": [{ "title": "Peepo!, Funnybones", "published": "01-01-1970" }],
-    "tag": "@allan&janet_ahlberg",
+    "name": "Anna Sewell",
+    "book": [{ "title": "Black Beauty", "published": "1877-01-01", "gutenbergId": 271 }],
+    "tag": "@anna_sewell",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "Kindness can travel farther than any hurried word."
+    "birthday": "1820-03-30T00:00:00.000Z"
   },
   {
     "id": 10,
-    "name": "Jill Murphy",
-    "book": [{ "title": "The Worst Witch", "published": "01-01-1970" }],
-    "tag": "@julia_murphy",
+    "name": "Beatrix Potter",
+    "book": [{ "title": "The Tale of Peter Rabbit", "published": "1902-01-01", "gutenbergId": 14838 }],
+    "tag": "@beatrix_potter",
     "time": "5h",
     "level": "1",
-    "birthday": "01-01-1950",
-    "quote": "A little imagination makes an ordinary day brighter."
+    "birthday": "1866-07-28T00:00:00.000Z"
   }
 ]

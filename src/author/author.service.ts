@@ -31,6 +31,18 @@ export class AuthorService {
     return this.toDto(author);
   }
 
+  async getAuthorByTag(tag: string): Promise<AuthorDto> {
+    const author = await this.prisma.author.findUnique({
+      where: { tag },
+    });
+
+    if (!author) {
+      throw new NotFoundException(`Author with tag "${tag}" not found`);
+    }
+
+    return this.toDto(author);
+  }
+
   async createAuthor(data: CreateAuthorDto): Promise<AuthorDto> {
     try {
       const author = await this.prisma.author.create({
